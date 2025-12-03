@@ -1,0 +1,14 @@
+package com.autodocer.DTO; // Or com.autodocer.DTO
+
+import java.util.List;
+
+public record EndpointInfo(
+        String methodName,
+        String httpMethod,
+        String path,
+        List<ParameterInfo> parameters,
+        Object responseType,
+        String summary,
+        String description
+) {}
+
